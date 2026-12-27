@@ -1,0 +1,9 @@
+docs
+tests
+node_modules
+.next
+.git
+.env*
+*.tsbuildinfo
+start-windows.bat
+start-mac.command
